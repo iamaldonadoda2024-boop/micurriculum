@@ -29,3 +29,4 @@
 ## Verificación final
 
 - Los commits locales (`README.md`, `HISTORIAL.md`, `MiCurriculum.txt`) quedaron publicados en `main` y la rama local está sincronizada con `origin/main`.
+- Se configuró `user.name`, `user.email` y la URL de `origin` en el ámbito local de este repositorio para usar siempre la cuenta `iamaldonadoda2024-boop`. El token queda en `.git/config` local, nunca en los archivos que se suben. Si el token se vence, hay que actualizarlo ahí.
