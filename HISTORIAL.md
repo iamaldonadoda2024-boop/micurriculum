@@ -24,4 +24,4 @@
 
 ## Temas pendientes a resolver
 
-- Conseguir un token de acceso de la cuenta `iamaldonadoda2024-boop` y volver a intentar la subida del commit local.
+- Generar un token de `iamaldonadoda2024-boop` con permiso `repo` y volver a intentar la subida de los commits locales. El token probado el 2026-11-26 era de la cuenta correcta pero sin scopes, por eso GitHub devolvió 403. El repositorio `IAGenerativa` sí se subió correctamente.
