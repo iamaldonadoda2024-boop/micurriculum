@@ -24,4 +24,8 @@
 
 ## Temas pendientes a resolver
 
-- Generar un token de `iamaldonadoda2024-boop` con permiso `repo` y volver a intentar la subida de los commits locales. El token probado el 2026-11-26 era de la cuenta correcta pero sin scopes, por eso GitHub devolvió 403. El repositorio `IAGenerativa` sí se subió correctamente.
+- Ninguno por ahora: la subida se completó correctamente el 2026-11-26 con un token de `iamaldonadoda2024-boop` con permiso `repo`. El repositorio `IAGenerativa` también se subió.
+
+## Verificación final
+
+- Los commits locales (`README.md`, `HISTORIAL.md`, `MiCurriculum.txt`) quedaron publicados en `main` y la rama local está sincronizada con `origin/main`.
